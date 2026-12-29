@@ -62,13 +62,13 @@
 
 body {
     min-block-size: 100svh;
-    font: 400 var(--font-body)/1.65 'Source Sans Pro', sans-serif;
+    font: 400 var(--font-body)/1.65 'Source Sans 3', sans-serif;
     background: var(--background);
     color: var(--text);
 }
 
 h1, h2, h3, h4, h5, h6 {
-    font-family: 'Roboto Slab', serif;
+    font-family: 'Libre Baskerville', serif;
     line-height: 1.25;
     color: var(--heading);
     margin-block-end: 0.5em;
@@ -125,6 +125,12 @@ a {
     border: 4px solid var(--border);
     border-radius: 50%;
     margin: 0 auto 1.25rem;
+}
+
+@media (prefers-color-scheme: dark) {
+    #headshot {
+        background-color: var(--text);
+    }
 }
 
 .profile-name {
